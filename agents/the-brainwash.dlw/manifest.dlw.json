@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Brainwash",
+  "universe": "ZOO · Zoolander",
+  "emergence": "ethereal",
+  "moniker": "⟦The Brainwash:ZOO:40bb91⟧",
+  "carbon": "the-brainwash.carbon.tiff (TIFF)",
+  "silicon": "the-brainwash.silicon.png (PNG)",
+  "seal_sha256": "f3655e0eedfc75dd0b0ecf07798513f653d6dd2ca72d5a0926e8c83ea86a0a77",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

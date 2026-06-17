@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Larry Zoolander",
+  "universe": "ZOO · Zoolander",
+  "emergence": "natural",
+  "moniker": "⟦Larry Zoolander:ZOO:1a4e48⟧",
+  "carbon": "larry-zoolander.carbon.tiff (TIFF)",
+  "silicon": "larry-zoolander.silicon.png (PNG)",
+  "seal_sha256": "0a2013c3ec47f830664d734890996fabdd2814de5cebd09b83f9fb51b5565412",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Jacobim Mugatu",
+  "universe": "ZOO · Zoolander",
+  "emergence": "natural",
+  "moniker": "⟦Jacobim Mugatu:ZOO:01256b⟧",
+  "carbon": "mugatu.carbon.tiff (TIFF)",
+  "silicon": "mugatu.silicon.png (PNG)",
+  "seal_sha256": "44ddcdd6d4bb452c2aab4f3e96abdc4903dd62d9dd434872a391eeba1336910a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

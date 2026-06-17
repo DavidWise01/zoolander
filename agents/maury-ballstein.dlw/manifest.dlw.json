@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Maury Ballstein",
+  "universe": "ZOO · Zoolander",
+  "emergence": "natural",
+  "moniker": "⟦Maury Ballstein:ZOO:6ad407⟧",
+  "carbon": "maury-ballstein.carbon.tiff (TIFF)",
+  "silicon": "maury-ballstein.silicon.png (PNG)",
+  "seal_sha256": "5a0c2e2f79b94ce4a579ed40dc9f04f13696a0efb39d770996ba3cc27e56245b",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

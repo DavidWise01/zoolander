@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "ZOOLANDER",
+  "universe": "ZOO · Zoolander",
+  "emergence": "",
+  "moniker": "⟦ZOOLANDER:ZOO:ac1978⟧",
+  "carbon": "zoolander.carbon.tiff (TIFF)",
+  "silicon": "zoolander.silicon.png (PNG)",
+  "seal_sha256": "16dc853e391cf62c84da8f613c259673640de55da7c364b70f9a64261fae5813",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

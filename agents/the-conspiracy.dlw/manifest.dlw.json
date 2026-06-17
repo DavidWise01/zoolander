@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Conspiracy",
+  "universe": "ZOO · Zoolander",
+  "emergence": "electrical",
+  "moniker": "⟦The Conspiracy:ZOO:9fac6f⟧",
+  "carbon": "the-conspiracy.carbon.tiff (TIFF)",
+  "silicon": "the-conspiracy.silicon.png (PNG)",
+  "seal_sha256": "25ac291c5a86339ffed1ea6ae96c39701baa4a7958f7b97d99506299d3d48e18",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

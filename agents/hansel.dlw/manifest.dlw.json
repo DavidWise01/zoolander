@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Hansel",
+  "universe": "ZOO · Zoolander",
+  "emergence": "natural",
+  "moniker": "⟦Hansel:ZOO:ffbe4b⟧",
+  "carbon": "hansel.carbon.tiff (TIFF)",
+  "silicon": "hansel.silicon.png (PNG)",
+  "seal_sha256": "ceedd0d38ee0cec76717ad4e908f69afed8e092ba5baf7e6c3e3d10812311c75",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

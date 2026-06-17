@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "derek-zoolander",
+    "name": "Derek Zoolander",
+    "epithet": "the beautiful, empty champion · Ben Stiller · natural",
+    "emergence": "natural",
+    "moniker": "⟦Derek Zoolander:ZOO:c1ba43⟧"
+  },
+  {
+    "slug": "hansel",
+    "name": "Hansel",
+    "epithet": "the free-spirit rival · Owen Wilson · natural",
+    "emergence": "natural",
+    "moniker": "⟦Hansel:ZOO:ffbe4b⟧"
+  },
+  {
+    "slug": "mugatu",
+    "name": "Jacobim Mugatu",
+    "epithet": "the designer behind the plot · Will Ferrell · natural",
+    "emergence": "natural",
+    "moniker": "⟦Jacobim Mugatu:ZOO:01256b⟧"
+  },
+  {
+    "slug": "matilda-jeffries",
+    "name": "Matilda Jeffries",
+    "epithet": "the journalist · the conscience · Christine Taylor · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦Matilda Jeffries:ZOO:e3b93b⟧"
+  },
+  {
+    "slug": "maury-ballstein",
+    "name": "Maury Ballstein",
+    "epithet": "the agent · Jerry Stiller · natural",
+    "emergence": "natural",
+    "moniker": "⟦Maury Ballstein:ZOO:6ad407⟧"
+  },
+  {
+    "slug": "katinka",
+    "name": "Katinka",
+    "epithet": "the henchwoman · Milla Jovovich · natural",
+    "emergence": "natural",
+    "moniker": "⟦Katinka:ZOO:aa6641⟧"
+  },
+  {
+    "slug": "larry-zoolander",
+    "name": "Larry Zoolander",
+    "epithet": "the ashamed father · Jon Voight · natural",
+    "emergence": "natural",
+    "moniker": "⟦Larry Zoolander:ZOO:1a4e48⟧"
+  },
+  {
+    "slug": "blue-steel",
+    "name": "Blue Steel",
+    "epithet": "the one identical look · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦Blue Steel:ZOO:2e2243⟧"
+  },
+  {
+    "slug": "the-brainwash",
+    "name": "The Brainwash",
+    "epithet": "the Manchurian trigger · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Brainwash:ZOO:40bb91⟧"
+  },
+  {
+    "slug": "the-derelicte",
+    "name": "Derelicte",
+    "epithet": "couture built on poverty · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦Derelicte:ZOO:366a7d⟧"
+  },
+  {
+    "slug": "the-conspiracy",
+    "name": "The Conspiracy",
+    "epithet": "the fashion-industrial assassination machine · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Conspiracy:ZOO:9fac6f⟧"
+  },
+  {
+    "slug": "the-malaysian-pm",
+    "name": "The Prime Minister of Malaysia",
+    "epithet": "the target with a conscience · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Prime Minister of Malaysia:ZOO:8751c6⟧"
+  },
+  {
+    "slug": "the-walk-off",
+    "name": "The Walk-Off",
+    "epithet": "the absurd ritual duel · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Walk-Off:ZOO:63078d⟧"
+  },
+  {
+    "slug": "the-center",
+    "name": "The Zoolander Center",
+    "epithet": "the school, the redemption · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Zoolander Center:ZOO:85423a⟧"
+  }
+]

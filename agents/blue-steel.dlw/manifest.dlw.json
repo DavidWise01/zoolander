@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Blue Steel",
+  "universe": "ZOO · Zoolander",
+  "emergence": "ethereal",
+  "moniker": "⟦Blue Steel:ZOO:2e2243⟧",
+  "carbon": "blue-steel.carbon.tiff (TIFF)",
+  "silicon": "blue-steel.silicon.png (PNG)",
+  "seal_sha256": "b1dbb54885c46877aae758faca9e80c01f2df2ecbcf4d41a37bc8ff7e08e8f7a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

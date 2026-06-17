@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Prime Minister of Malaysia",
+  "universe": "ZOO · Zoolander",
+  "emergence": "spiritual",
+  "moniker": "⟦The Prime Minister of Malaysia:ZOO:8751c6⟧",
+  "carbon": "the-malaysian-pm.carbon.tiff (TIFF)",
+  "silicon": "the-malaysian-pm.silicon.png (PNG)",
+  "seal_sha256": "c83086d384b15273b41e26cebdc928970bd3ae582bfb90ef9ad2007e53e26b60",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

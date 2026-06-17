@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Derelicte",
+  "universe": "ZOO · Zoolander",
+  "emergence": "electrical",
+  "moniker": "⟦Derelicte:ZOO:366a7d⟧",
+  "carbon": "the-derelicte.carbon.tiff (TIFF)",
+  "silicon": "the-derelicte.silicon.png (PNG)",
+  "seal_sha256": "3533a61f381c27e23040e27a30da08f10098e74837ada73cb9e3f19864222f43",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

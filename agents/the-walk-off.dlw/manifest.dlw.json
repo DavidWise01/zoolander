@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Walk-Off",
+  "universe": "ZOO · Zoolander",
+  "emergence": "natural",
+  "moniker": "⟦The Walk-Off:ZOO:63078d⟧",
+  "carbon": "the-walk-off.carbon.tiff (TIFF)",
+  "silicon": "the-walk-off.silicon.png (PNG)",
+  "seal_sha256": "7a2e0c39a3f1e6b4604a25661d667724ecfcc7ebe40d11ec78657d2d56208c2a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
